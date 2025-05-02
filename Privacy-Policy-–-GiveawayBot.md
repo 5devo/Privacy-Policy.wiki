@@ -1,85 +1,173 @@
-# Privacy Policy – GiveawayBot
+Privacy Policy for Vortex
 
-## Welcome
+Last Updated: May 2, 2025
 
-Welcome to GiveawayBot, a Discord bot designed to efficiently manage giveaways. We prioritize your privacy and are committed to protecting any data we collect.
-
-
----
-
-## Data We Collect
-
-GiveawayBot only collects minimal data necessary for its functionality, including:
-
-User IDs – To track giveaway participants and winners.
-
-Server IDs – To manage giveaways within a server.
-
-Message Data (Limited) – Only for detecting giveaway-related commands (not stored).
-
-Role Information – To restrict giveaways to specific roles when required.
-
-
-We do not collect or store sensitive personal data such as emails, passwords, or private messages.
+This Privacy Policy outlines how Vortex ("the Bot," "we," "us," or "our") collects, uses, and protects your data on Discord. By using the Bot, you agree to this policy.
 
 
 ---
 
-## How We Use Your Data
+1. Data We Collect
 
-The collected data is used strictly for:
+A. Server & User Information
 
-Managing and hosting giveaways.
+Basic Server Data:
 
-Selecting winners fairly.
-
-Restricting participation based on server roles.
-
-Ensuring giveaway eligibility and preventing abuse.
+Server ID, name, and configuration settings (prefix, enabled features).
 
 
-We do not sell, share, or use your data for advertising or AI training.
+User Information:
+
+User ID, username, discriminator, and avatar (for rank cards and stats).
+
+Roles and permissions (for command access).
+
+
+
+B. XP & Leveling System
+
+Message Activity:
+
+Number of messages sent (no message content stored).
+
+XP earned, current level, and progression.
+
+
+Voice Activity:
+
+Time spent in voice channels (in minutes).
+
+
+
+C. Giveaways
+
+Giveaway Entries:
+
+User IDs of participants.
+
+Timestamps of entry.
+
+
+Giveaway Details:
+
+Prize, duration, winner count, and host.
+
+
+
+D. Auto-Moderation & Logging
+
+Moderation Actions:
+
+Deleted/edited messages (if logging is enabled).
+
+Bans, kicks, warnings (stored per server settings).
+
+
+Automated Filters:
+
+Blacklisted words/links (no message content stored long-term).
+
+
+
+E. Command Usage
+
+Executed Commands:
+
+Command name, timestamp, and user who triggered it.
+
+No arguments or sensitive input stored.
+
+
 
 
 ---
 
-## Data Storage & Security
+2. How We Use Data
 
-GiveawayBot does not store message content permanently.
+Data Type	Purpose	Retention Period
 
-We do not store any user data outside of Discord.
-
-All stored data (such as giveaway entries) is automatically deleted after the giveaway ends.
-
-
-
----
-
-## User Control & Opt-Out
-
-Opting Out – Since GiveawayBot does not track personal activity, there is no need to opt out of data tracking.
-
-Data Removal – If you want your data removed (e.g., from a giveaway entry), you can contact the server administrator to delete the giveaway.
+Server Config	Enable/disable features	Until server removes the Bot
+XP Stats	Rank tracking, leaderboards	Until user/server resets data
+Giveaway Entries	Winner selection	Deleted after giveaway ends
+Moderation Logs	Audit trail	Configurable (default: 30 days)
 
 
 
 ---
 
-## Third-Party Services
+3. Data Storage & Security
 
-GiveawayBot does not integrate with any third-party services that collect user data.
+All data is stored securely using encryption.
+
+No personal messages or sensitive content is saved.
+
+Third-Party Access:
+
+We do not sell or share data with external services.
+
+Data is only processed via Discord’s API.
+
+
 
 
 ---
 
-## Changes to This Policy
+4. User Rights & Control
 
-We may update this Privacy Policy as necessary. Any changes will be announced in our official support server.
+A. Opting Out
+
+XP Tracking: Disable with statstracking off (admins only).
+
+Giveaways: Users can choose not to participate.
+
+Data Deletion: Request removal via [Vortex Support].
+
+
+B. Discord’s Native Controls
+
+Users can disable "Server Data" in Discord Privacy Settings.
+
+Presence/Message Content intents respect Discord’s permissions.
+
 
 
 ---
 
-## Agreement
+5. Compliance
 
-By using GiveawayBot, you agree to this Privacy Policy.
+GDPR/CCPA: Users may request data access/deletion.
+
+Under 13? The Bot does not knowingly collect data from minors.
+
+
+
+---
+
+6. Changes to This Policy
+
+Updates will be posted in our [Vortex Support]. Continued use constitutes acceptance.
+
+Contact Us:
+
+Discord: [Vortex Support]
+
+Email: [Your Contact Email]
+
+
+
+---
+
+Appendix: Command-Specific Data Handling
+
+Command	Data Collected	Retention
+
+rank	User ID, level, XP	Persistent
+giveaway start	Prize, duration, entries	Until ended
+stats	Message/voice stats	Server-configurable
+warn	User ID, reason	Until cleared
+
+
+By using Vortex, you acknowledge this policy.
+
+Last Updated: May 2, 2025
 
