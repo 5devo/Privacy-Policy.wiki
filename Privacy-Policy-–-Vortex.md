@@ -1,173 +1,82 @@
-Privacy Policy for Vortex
 
-Last Updated: May 2, 2025
+# **Vortex Privacy Policy**  
+**Last Updated:** May 2, 2025  
 
-This Privacy Policy outlines how Vortex ("the Bot," "we," "us," or "our") collects, uses, and protects your data on Discord. By using the Bot, you agree to this policy.
-
-
----
-
-1. Data We Collect
-
-A. Server & User Information
-
-Basic Server Data:
-
-Server ID, name, and configuration settings (prefix, enabled features).
-
-
-User Information:
-
-User ID, username, discriminator, and avatar (for rank cards and stats).
-
-Roles and permissions (for command access).
-
-
-
-B. XP & Leveling System
-
-Message Activity:
-
-Number of messages sent (no message content stored).
-
-XP earned, current level, and progression.
-
-
-Voice Activity:
-
-Time spent in voice channels (in minutes).
-
-
-
-C. Giveaways
-
-Giveaway Entries:
-
-User IDs of participants.
-
-Timestamps of entry.
-
-
-Giveaway Details:
-
-Prize, duration, winner count, and host.
-
-
-
-D. Auto-Moderation & Logging
-
-Moderation Actions:
-
-Deleted/edited messages (if logging is enabled).
-
-Bans, kicks, warnings (stored per server settings).
-
-
-Automated Filters:
-
-Blacklisted words/links (no message content stored long-term).
-
-
-
-E. Command Usage
-
-Executed Commands:
-
-Command name, timestamp, and user who triggered it.
-
-No arguments or sensitive input stored.
-
-
-
+### **1. Introduction**  
+Vortex ("the Bot," "we," or "our") respects your privacy. This policy explains how we collect, use, and protect your data when you interact with our Discord bot. By using Vortex, you agree to this policy.  
 
 ---
 
-2. How We Use Data
+### **2. Data We Collect**  
+We only collect data necessary for the Bot’s functionality, all via Discord’s API:  
 
-Data Type	Purpose	Retention Period
+#### **A. Server & User Data**  
+- **Server IDs, names, and configurations** (e.g., prefixes, enabled features).  
+- **User IDs, usernames, discriminators, and avatars** (for rank cards/stats).  
+- **Roles/permissions** (to enforce command access).  
 
-Server Config	Enable/disable features	Until server removes the Bot
-XP Stats	Rank tracking, leaderboards	Until user/server resets data
-Giveaway Entries	Winner selection	Deleted after giveaway ends
-Moderation Logs	Audit trail	Configurable (default: 30 days)
+#### **B. XP & Leveling**  
+- **Message activity** (count, no content stored).  
+- **Voice activity** (time spent in channels).  
 
+#### **C. Giveaways**  
+- **Participant User IDs** and entry timestamps.  
+- **Giveaway details** (prize, duration, winners).  
 
+#### **D. Moderation**  
+- **Actions** (warnings, bans) if logging is enabled.  
+- **Filtered content** (blacklisted words/links; no message storage).  
 
----
-
-3. Data Storage & Security
-
-All data is stored securely using encryption.
-
-No personal messages or sensitive content is saved.
-
-Third-Party Access:
-
-We do not sell or share data with external services.
-
-Data is only processed via Discord’s API.
-
-
-
+#### **E. Commands**  
+- **Command usage** (name, timestamp; no arguments stored).  
 
 ---
 
-4. User Rights & Control
-
-A. Opting Out
-
-XP Tracking: Disable with statstracking off (admins only).
-
-Giveaways: Users can choose not to participate.
-
-Data Deletion: Request removal via [Vortex Support].
-
-
-B. Discord’s Native Controls
-
-Users can disable "Server Data" in Discord Privacy Settings.
-
-Presence/Message Content intents respect Discord’s permissions.
-
-
+### **3. How We Use Data**  
+| **Data Type**       | **Purpose**                          | **Retention**                     |  
+|---------------------|--------------------------------------|-----------------------------------|  
+| Server Config       | Feature customization                | Until server removes the Bot      |  
+| XP Stats            | Leaderboards, rankings               | Until reset by server/user        |  
+| Giveaway Entries    | Winner selection                     | Deleted after giveaway ends       |  
+| Moderation Logs     | Audit trail                          | Configurable (default: 30 days)   |  
 
 ---
 
-5. Compliance
-
-GDPR/CCPA: Users may request data access/deletion.
-
-Under 13? The Bot does not knowingly collect data from minors.
-
-
+### **4. Data Security**  
+- All data is **encrypted** and stored securely.  
+- **No third-party sharing/selling**. Data is processed solely via Discord’s API.  
 
 ---
 
-6. Changes to This Policy
-
-Updates will be posted in our [Vortex Support]. Continued use constitutes acceptance.
-
-Contact Us:
-
-Discord: [Vortex Support]
-
-Email: [Your Contact Email]
-
-
+### **5. Your Rights**  
+- **Opt Out**: Admins can disable features like XP tracking (`statstracking off`).  
+- **Delete Data**: Request removal via [Vortex Support Server].  
+- **Discord Controls**: Users may disable "Server Data" in Discord’s Privacy Settings.  
 
 ---
 
-Appendix: Command-Specific Data Handling
+### **6. Compliance**  
+- **GDPR/CCPA**: Request data access/deletion by contacting us.  
+- **Minors**: We do not knowingly collect data from users under 13.  
 
-Command	Data Collected	Retention
+---
 
-rank	User ID, level, XP	Persistent
-giveaway start	Prize, duration, entries	Until ended
-stats	Message/voice stats	Server-configurable
-warn	User ID, reason	Until cleared
+### **7. Policy Updates**  
+Changes will be posted in our [Support Server]. Continued use constitutes acceptance.  
 
+**Contact Us:**  
+- Discord: [Vortex Support Server]  
+- Email: [Your Contact Email]  
 
-By using Vortex, you acknowledge this policy.
+---
 
-Last Updated: May 2, 2025
+### **Appendix: Command-Specific Data**  
+| **Command**     | **Data Collected**           | **Retention**            |  
+|-----------------|------------------------------|--------------------------|  
+| `rank`          | User ID, level, XP           | Persistent               |  
+| `giveaway`      | Prize, entries               | Until ended              |  
+| `warn`          | User ID, reason              | Until cleared            |  
 
+---
+
+**By using Vortex, you acknowledge this policy.**  
