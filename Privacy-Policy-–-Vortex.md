@@ -65,8 +65,8 @@ We only collect data necessary for the Bot’s functionality, all via Discord’
 Changes will be posted in our [Support Server]. Continued use constitutes acceptance.  
 
 **Contact Us:**  
-- Discord: [Vortex Support Server]  
-- Email: [Your Contact Email]  
+- Discord: https://discord.gg/cS2ncFff
+- Email: Vortex@gamil.com
 
 ---
 
