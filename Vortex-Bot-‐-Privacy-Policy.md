@@ -1,139 +1,36 @@
-# **Vortex Bot - Privacy Policy**    
+# **Privacy Policy for Discord GiveawayBot**  
 
-Welcome to **Vortex Bot**! This Privacy Policy outlines how we collect, use, and protect your data when you interact with our Discord bot. By using Vortex, you agree to the terms described below.  
 
----
+## **1. Introduction**  
+This Privacy Policy explains how the **Discord Giveaway Bot** ("Bot," "we," or "us") collects, uses, and protects your data when you use commands such as `gstart`, `gend`, `gdelete`, `greroll`, `glist`, and `help`. By using this Bot, you agree to the terms outlined in this policy.  
 
-## **1. Data Collection**  
+## **2. Data We Collect**  
+The Bot may collect and store the following information when used in your Discord server:  
 
-Vortex Bot may collect and process the following types of data:  
+- **Server Information:**  
+  - Server ID, name, and channel settings.  
+- **User Information:**  
+  - User IDs and usernames of giveaway participants.  
+- **Giveaway Data:**  
+  - Prize details, winner selections, timestamps, and message IDs.  
 
-### **1.1 User Data**  
-- **Discord User ID** (to identify users for commands like moderation, profiles, and economy)  
-- **Username & Discriminator** (for user identification in logs and moderation actions)  
-- **Server Nicknames** (if modified via `/setnick`)  
-- **Roles & Permissions** (for role management and command access)  
+## **3. How We Use Your Data**  
+The collected data is used for:  
+- Creating and managing giveaways (`gstart`, `gend`).  
+- Selecting and announcing winners.  
+- Storing logs for moderation (`gdelete`, `greroll`, `glist`).  
+- Providing support and troubleshooting (`help`).  
 
-### **1.2 Server Data**  
-- **Server ID** (to store server-specific settings like prefixes, logs, and autoroles)  
-- **Channel IDs** (for logging, moderation actions, and custom command responses)  
-- **Role IDs** (for role management, autorole, and permission checks)  
+## **4. Data Storage & Security**  
+- Data is stored securely and is only accessible to the Bot’s administrators.  
+- We do not share or sell your data to third parties.  
+- Data is retained only as long as necessary and can be deleted upon request.  
 
-### **1.3 Command & Interaction Data**  
-- **Command Usage** (logs for moderation, debugging, and analytics)  
-- **Message Content** (only when explicitly required, such as `/purge` or `/reminder`)  
-- **Moderation Actions** (bans, kicks, timeouts for audit logs)  
+## **5. User Rights**  
+- You can request data access or deletion by contacting the Bot’s developers.  
+- You can stop data collection by removing the Bot from your server.  
 
-### **1.4 Temporary Data Storage**  
-- **Cache Data** (stored temporarily for performance optimization)  
-- **Session Data** (for active commands like `/blackjack` or `/mathquiz`)  
+## **6. Policy Updates**  
+We may update this Privacy Policy. Significant changes will be announced via the Bot’s official documentation.  
 
----
-
-## **2. How We Use Your Data**  
-
-### **2.1 Bot Functionality**  
-- To execute commands (e.g., `/ban`, `/kick`, `/reminder`)  
-- To store server settings (e.g., `/autorole`, `/logs set`)  
-- To provide moderation features (e.g., `/timeout`, `/purge`)  
-
-### **2.2 Analytics & Improvements**  
-- **Command Usage Stats** (to improve performance and fix bugs)  
-- **Error Logging** (to troubleshoot crashes and issues)  
-
-### **2.3 Security & Moderation**  
-- **Audit Logs** (to track moderation actions)  
-- **Anti-Abuse Measures** (rate-limiting, spam detection)  
-
----
-
-## **3. Data Storage & Retention**  
-
-- **Discord API Data** (cached temporarily, not stored long-term)  
-- **Server Settings** (stored in a database until manually removed)  
-- **Moderation Logs** (retained for security and compliance)  
-- **User Economy Data** (if applicable, stored until user/server removal)  
-
-### **3.1 Third-Party Services**  
-Vortex may use:  
-- **Database Hosting** (MongoDB, PostgreSQL, or similar)  
-- **Server Hosting** (Discord.js, cloud services)  
-- **Analytics Tools** (for performance tracking)  
-
----
-
-## **4. Data Sharing & Disclosure**  
-
-- **We do not sell your data.**  
-- **Data may be shared with server admins** (e.g., moderation logs).  
-- **Legal compliance:** Data may be disclosed if required by law.  
-
----
-
-## **5. User Rights & Control**  
-
-### **5.1 Data Access & Deletion**  
-- Users can request data deletion via **[Support Server Link]**.  
-- Server owners can reset bot data with `/resetdata` (if available).  
-
-### **5.2 Opting Out**  
-- Block the bot to prevent data collection.  
-- Leave servers where Vortex is active.  
-
----
-
-## **6. Security Measures**  
-
-- **Encrypted Storage** (database protections)  
-- **Limited Access** (only trusted developers handle data)  
-- **Regular Audits** (to ensure compliance)  
-
----
-
-## **7. Changes to This Policy**  
-
-We may update this policy. Check the **[GitHub Repository]** for changes.  
-
----
-
-## **8. Contact Us**  
-
-For privacy concerns, join our **[Support Server]**.  
-
----
-
-# **Vortex Bot - Commands List**  
-
-### **🔧 Moderation**  
-`/ban` - Ban a user  
-`/kick` - Kick a user  
-`/timeout` - Mute a user  
-`/purge` - Bulk-delete messages  
-`/lock` - Lock a channel  
-`/unlock` - Unlock a channel  
-`/slowmode` - Set slowmode  
-
-### **🛠️ Utility**  
-`/reminder` - Set reminders  
-`/timer` - Create a countdown  
-`/afk` - Set AFK status  
-`/embed` - Create custom embeds  
-
-### **🎮 Fun & Games**  
-`/blackjack` - Play Blackjack  
-`/mathquiz` - Math challenge  
-`/rockpaperscissors` - Play RPS  
-
-### **⚙️ Server Management**  
-`/autorole` - Set up auto-roles  
-`/setnick` - Change nicknames  
-`/add-emoji` - Add emojis  
-
-### **ℹ️ Information**  
-`/serverinfo` - Server details  
-`/userinfo` - User profile  
-`/avatar` - Get user avatars  
-
----
-
-**By using Vortex, you agree to this policy.** 🚀
+By using this Bot, you agree to this Privacy Policy.  
